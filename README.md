@@ -1,6 +1,6 @@
 # Hi, I'm Ifeanyi Nnani 👋
 
-**Aspiring SOC Analyst | Google Cybersecurity Certified | Vulnerability Management • Threat Analysis • Hands-On Labs**
+**Cybersecurity | SOC analysis, vulnerability assessment, GRC | Google Cybersecurity Certified**
 
 I'm an electrical and electronic engineer moving into cybersecurity. I build and document hands-on labs in isolated, authorized environments, and every project below includes the steps, evidence and a write-up.
 
