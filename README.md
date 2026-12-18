@@ -26,7 +26,7 @@ I'm an electrical and electronic engineer moving into cybersecurity. I build and
 > All targets are lab or training environments with written authorization. Sensitive values are redacted.
 
 ## Tools
-Kali Linux · Wireshark · Nmap / Zenmap · ffuf · sqlmap · John the Ripper · pdfcrack · Nessus · Wazuh · VirtualBox · Linux · Windows
+Kali Linux · Wireshark · Nmap / Zenmap · ffuf · sqlmap · John the Ripper · pdfcrack · VirtualBox · Linux · Windows
 
 ## Next
 Threat hunting lab (Ansible and Python), more SIEM and vulnerability-management write-ups, and CompTIA Security+.
