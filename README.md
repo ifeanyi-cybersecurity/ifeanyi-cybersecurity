@@ -9,7 +9,8 @@ I'm an electrical and electronic engineer moving into cybersecurity. I build and
 ## Certifications and training
 - Google Cybersecurity Professional Certificate (Google / Coursera), Jul 2026
 - TS Academy Cybersecurity Program, Aug 2026
-- NETWORKWALKS cybersecurity internship training, Batch B084, started Oct 2026 (in progress)
+- NETWORKWALKS cybersecurity internship, Batch B084, Oct-Nov 2026 (completed; final exam 85/100)
+- Intro to Splunk (eLearning), Splunk, Dec 2026
 
 ## Projects
 
